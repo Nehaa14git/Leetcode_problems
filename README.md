@@ -100,6 +100,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1882-process-tasks-using-servers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2747-count-zero-request-servers) |
@@ -322,6 +323,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2256-minimum-average-difference) |
 ## Design
 |  |
 | ------- |
