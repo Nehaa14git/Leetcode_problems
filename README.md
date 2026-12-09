@@ -17,6 +17,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -101,6 +102,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [1882-process-tasks-using-servers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1882-process-tasks-using-servers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2747-count-zero-request-servers) |
@@ -168,6 +170,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -374,4 +377,8 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
