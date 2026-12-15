@@ -89,6 +89,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [1202-smallest-string-with-swaps](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Array
 |  |
@@ -104,6 +105,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2256-minimum-average-difference) |
@@ -271,6 +273,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [1202-smallest-string-with-swaps](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -278,6 +281,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3665-twisted-mirror-path-count) |
