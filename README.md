@@ -133,6 +133,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3886-sum-of-sortable-integers) |
 | [3934-smallest-unique-subarray](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3934-smallest-unique-subarray) |
@@ -176,6 +177,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3886-sum-of-sortable-integers) |
 ## Hash Table
 |  |
