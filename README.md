@@ -68,6 +68,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Nehaa14git/Leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
@@ -109,6 +110,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [1992-find-all-groups-of-farmland](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
@@ -337,6 +339,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
