@@ -23,6 +23,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [2409-count-days-spent-together](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -82,6 +83,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -163,6 +165,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3886-sum-of-sortable-integers) |
@@ -196,6 +199,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3934-smallest-unique-subarray](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3934-smallest-unique-subarray) |
 ## Bit Manipulation
@@ -407,4 +411,8 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
