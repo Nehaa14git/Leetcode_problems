@@ -228,6 +228,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Nehaa14git/Leetcode_problems/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nehaa14git/Leetcode_problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Nehaa14git/Leetcode_problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1201-ugly-number-iii) |
@@ -418,4 +419,8 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Nehaa14git/Leetcode_problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
