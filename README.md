@@ -16,6 +16,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [1202-smallest-string-with-swaps](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -117,6 +118,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1882-process-tasks-using-servers) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
@@ -200,6 +202,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Nehaa14git/Leetcode_problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
@@ -436,6 +439,7 @@ A structured collection of optimized Java solutions for algorithmic problems, wi
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nehaa14git/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nehaa14git/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
